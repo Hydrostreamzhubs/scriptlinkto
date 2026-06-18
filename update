@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Hydrostreamzhubs/GrowAGarden-ScriptV2/refs/heads/main/Update.V2"))()
